@@ -171,7 +171,7 @@ Shared across all pages. Handles:
 ## Google & SEO
 
 - **Google Search Console:** verified via HTML file (google1d6b717890f995da.html in root)
-- **Sitemap:** sitemap.xml submitted to Search Console June 25, 2026
+- **Sitemap:** sitemap.xml submitted to Search Console June 25, 2026; article PDFs added December 15, 2026
 - **Open Graph tags:** present on all pages
 - **JSON-LD schema:** Person schema on index.html
 - **Canonical URLs:** present on all pages
